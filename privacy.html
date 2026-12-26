@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tab Daddy — Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --border: rgba(15, 23, 42, 0.1);
+        --ink: #0f172a;
+        --muted: #475569;
+        --accent: #1d63ed;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0f1318;
+          --card: #161b22;
+          --border: rgba(255, 255, 255, 0.1);
+          --ink: #f1f5f9;
+          --muted: #94a3b8;
+          --accent: #4c8dff;
+        }
+      }
+      body {
+        margin: 0;
+        padding: 40px 20px;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.65;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 36px;
+      }
+      h1 {
+        margin-top: 0;
+        font-size: 28px;
+        letter-spacing: -0.02em;
+      }
+      h2 {
+        margin-top: 28px;
+        font-size: 18px;
+        color: var(--ink);
+      }
+      p, li {
+        color: var(--muted);
+        font-size: 15px;
+      }
+      .updated {
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .highlight {
+        padding: 14px 16px;
+        border-radius: 10px;
+        background: rgba(29, 99, 237, 0.08);
+        color: var(--ink);
+        font-weight: 500;
+      }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.92em;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Tab Daddy Privacy Policy</h1>
+      <p class="updated">Last updated: December 21, 2026</p>
+
+      <p class="highlight">
+        Tab Daddy operates 100% locally inside your Chrome browser. It collects zero personal data,
+        makes zero external network requests, uses zero analytics or telemetry, and never sells or
+        shares any information with third parties.
+      </p>
+
+      <h2>1. Data We Access Locally (and Why)</h2>
+      <ul>
+        <li>
+          <strong>Open tab URLs and titles (<code>tabs</code> permission):</strong> Used solely in
+          memory to detect duplicate URLs, forward deep-link anchors, sort tabs inside groups, and
+          cap spare blank New Tabs.
+        </li>
+        <li>
+          <strong>Tab group metadata (<code>tabGroups</code> permission):</strong> Used to create,
+          name, color, pin, reorder, and collapse Chrome native tab groups.
+        </li>
+        <li>
+          <strong>Local settings &amp; counters (<code>storage</code> permission):</strong> Your
+          preferences, pinned group list, domain allowlist, and prevented-duplicate counter are
+          saved exclusively in <code>chrome.storage.local</code>. Temporary session exemptions
+          (for &ldquo;Open anyway&rdquo; tabs and click-to-peek group state) are stored in
+          <code>chrome.storage.session</code> and cleared automatically when Chrome closes.
+        </li>
+        <li>
+          <strong>On-demand draft detection (<code>scripting</code> &amp; host permissions):</strong>
+          Before closing an idle duplicate tab during merge, Tab Daddy injects a minimal,
+          self-contained check to detect whether the page has unsaved user input in non-sensitive
+          form fields (<code>&lt;textarea&gt;</code>, modified non-password/non-hidden
+          <code>&lt;input&gt;</code>, or focused/dialog-scoped composer elements). The check
+          <strong>never reads, logs, stores, or transmits your typed text</strong>; it returns
+          only a boolean flag (<code>hasDraft: true | false</code>).
+        </li>
+        <li>
+          <strong>Context menu (<code>contextMenus</code> permission):</strong> Adds a single
+          right-click menu entry to pin or unpin the current tab&rsquo;s group.
+        </li>
+      </ul>
+
+      <h2>2. Data Never Collected or Transmitted</h2>
+      <ul>
+        <li>No browsing history is uploaded or stored persistently.</li>
+        <li>No form contents, passwords, cookies, or page text are read or exported.</li>
+        <li>No remote scripts, analytics SDKs, advertising identifiers, or external APIs are used.</li>
+      </ul>
+
+      <h2>3. User Control &amp; Deletion</h2>
+      <p>
+        You can pause Tab Daddy, reset counters, or edit pinned groups and allowlisted domains at
+        any time from the extension popup. Uninstalling Tab Daddy permanently deletes all locally
+        stored preferences from your browser.
+      </p>
+
+      <h2>4. Contact</h2>
+      <p>
+        If you have questions about this privacy policy, please contact the publisher via the
+        support link listed on the Tab Daddy Chrome Web Store page.
+      </p>
+    </main>
+  </body>
+</html>

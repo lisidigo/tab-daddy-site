@@ -399,6 +399,48 @@ code {
   margin: 0 0 20px;
 }
 
+.policy-wrap {
+  padding: 40px 0 64px;
+}
+
+.policy-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 36px;
+}
+
+.policy-card h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+  letter-spacing: -0.02em;
+}
+
+.policy-card h2 {
+  margin: 28px 0 10px;
+  font-size: 18px;
+  color: var(--ink);
+}
+
+.policy-card p {
+  color: var(--ink-muted);
+  font-size: 15px;
+}
+
+.policy-updated {
+  margin: 0 0 16px;
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.policy-highlight {
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: rgba(29, 99, 237, 0.08);
+  color: var(--ink) !important;
+  font-weight: 500;
+}
+
 @media (max-width: 760px) {
   .hero-grid,
   .feature-list {
@@ -411,5 +453,8 @@ code {
   }
   .tip-card {
     padding: 20px;
+  }
+  .policy-card {
+    padding: 22px;
   }
 }
